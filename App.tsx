@@ -3,8 +3,8 @@ import { FlatList,Pressable ,StyleSheet,Text, TextInput,View,} from 'react-nativ
 
  type Categorie = 'Cours' | 'Transport' | 'Vie';
 
-  type Filtre =  'Toutes' | 'En attente' ;
-
+ type Filtre =  'Toutes' | 'En attente' ;
+ 
 type Depense = {
    id: number;
   libelle:string;
